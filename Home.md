@@ -5,3 +5,5 @@ Esta wiki se ira actualizando en base a los avances y aportes de comunidad.
 
 ## Guias
 * [Conceptos Basicos](Conceptos)
+* [Extensiones](Extensiones)
+## Recursos
