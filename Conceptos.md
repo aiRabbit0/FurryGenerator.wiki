@@ -1,5 +1,5 @@
 ## Introduccion a los generadores
-### Stable diffusion
+### Stable Diffusion
 ## Conceptos basicos
 Prompt positivo, la indicación que queremos que se realice. Ejemplo A female coyote painted in impressionism style
 Promt negativo, la indicación sobre lo que no queremos en el resultado. Ejemplo: explicit, blur, mutated extra limbs.
