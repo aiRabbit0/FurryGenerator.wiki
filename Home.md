@@ -5,5 +5,7 @@ Esta wiki se ira actualizando en base a los avances y aportes de comunidad.
 
 ## Guias
 * [Conceptos Basicos](Conceptos)
+* [Creacion de imagenes (Basico)](Basico)
+* [Creacion de imagenes (Avanzado)](Avanzado)
 * [Extensiones](Extensiones)
 ## Recursos
