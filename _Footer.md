@@ -1,0 +1,1 @@
+Esta wiki fue realizada por [AIRabbit](https://github.com/AIrabbit0) y derechos reservados para este mismo.
